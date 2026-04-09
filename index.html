@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jesfod Association - Site Officiel | Sessions, Projets, Membres, Actualités</title>
+    <meta name="description" content="Découvrez Jesfod Association : nos sessions, projets en cours et réalisés, membres du bureau et de l'association, actualités. Rejoignez-nous !">
+    <meta name="keywords" content="Jesfod, association, sessions, projets, membres, actualités, bureau">
+    <meta name="author" content="Jesfod Association">
+    
+    <!-- Open Graph for SEO -->
+    <meta property="og:title" content="Jesfod Association">
+    <meta property="og:description" content="Association dédiée à [votre mission, ex: éducation, environnement]. Sessions, projets, membres.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jesfod.org">
+    <meta property="og:image" content="images/og-image.jpg">
+    
+    <!-- Schema.org JSON-LD for Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NGO",
+        "name": "Jesfod Association",
+        "url": "https://jesfod.org",
+        "description": "Association [votre description, ex: pour le développement local].",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "FR"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "contact",
+            "url": "mailto:contact@jesfod.org"
+        }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Navigation principale">
+            <div class="nav-container">
+                <a href="#accueil" class="logo nav-link">Jesfod</a>
+                <ul class="nav-menu">
+                    <li><a href="#accueil" class="nav-link" data-section="accueil">Accueil</a></li>
+                    <li><a href="#sessions" class="nav-link" data-section="sessions">Sessions</a></li>
+                    <li><a href="#projets" class="nav-link" data-section="projets">Projets</a></li>
+                    <li><a href="#projets-realises" class="nav-link" data-section="projets-realises">Projets Réalisés</a></li>
+                    <li><a href="#actualites" class="nav-link" data-section="actualites">Actualités</a></li>
+                    <li><a href="#membres-bureau" class="nav-link" data-section="membres-bureau">Bureau</a></li>
+                    <li><a href="#membres" class="nav-link" data-section="membres">Membres</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Accueil -->
+        <section id="accueil" class="section active" role="region" aria-label="Accueil">
+            <div class="hero">
+                <h1>Bienvenue à  la Jesfod </h1>
+                <p class="hero-text">Nous œuvrons pour [votre mission : éducation, solidarité, environnement]. Rejoignez nos sessions, projets et communauté dynamique.</p>
+                <a href="#sessions" class="cta-button">Participer</a>
+            </div>
+        </section>
+
+        <!-- Sessions -->
+        <section id="sessions" class="section" role="region" aria-label="Sessions et événements">
+            <h2>Sessions & Événements</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjBmIi8+PHRleHQgeD0iNTAlIiB5PSI5MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzk5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2Vzc2lvbiAxPC90ZXh0Pjwvc3ZnPg==" alt="Session 1 : Formation initiation" loading="lazy">
+                    <h3>Session Initiation</h3>
+                    <p>Date : 15 Oct 2024. Description détaillée de la session.</p>
+                </article>
+                <article class="card">
+                    <img src="images/session2.jpg" alt="Session 2 : Atelier avancé" loading="lazy">
+                    <h3>Atelier Avancé</h3>
+                    <p>Date : 20 Nov 2024. Plus d'infos ici.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projets -->
+        <section id="projets" class="section" role="region" aria-label="Projets en cours">
+            <h2>Projets en Cours</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="images/projet1.jpg" alt="Projet 1 : Développement local" loading="lazy">
+                    <h3>Développement Local</h3>
+                    <p>Objectif : Améliorer les infrastructures. Statut : 60%.</p>
+                </article>
+                <!-- Add more -->
+            </div>
+        </section>
+
+        <!-- Projets Réalisés -->
+        <section id="projets-realises" class="section" role="region" aria-label="Projets réalisés">
+            <h2>Projets Réalisés</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="images/realise1.jpg" alt="Projet réalisé : École construite" loading="lazy">
+                    <h3>Construction École</h3>
+                    <p>Achève en 2023. Impact : 200 enfants.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Actualités -->
+        <section id="actualites" class="section" role="region" aria-label="Actualités">
+            <h2>Actualités</h2>
+            <div class="carousel">
+                <div class="carousel-track">
+                    <article class="card">
+                        <h3>Nouvelle Session Ouverte</h3>
+                        <p>24 Sep 2024</p>
+                    </article>
+                    <!-- More news items -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Membres du Bureau -->
+        <section id="membres-bureau" class="section" role="region" aria-label="Membres du bureau">
+            <h2>Membres du Bureau</h2>
+            <div class="grid">
+                <article class="card member">
+                    <img src="images/president.jpg" alt="Portrait du Président" loading="lazy">
+                    <h3>Prénom Nom - Président</h3>
+                    <p>Description : Expérience et rôle dans l'association.</p>
+                </article>
+                <!-- Trésorier, Secrétaire, etc. -->
+            </div>
+        </section>
+
+        <!-- Membres -->
+        <section id="membres" class="section" role="region" aria-label="Membres de l'association">
+            <h2>Membres de l'Association</h2>
+            <div class="grid">
+                <article class="card member">
+                    <img src="images/membre1.jpg" alt="Membre 1" loading="lazy">
+                    <h3>Jean Dupont</h3>
+                    <p>Actif dans les projets, bénévole depuis 2022.</p>
+                </article>
+                <!-- More members -->
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section" role="region" aria-label="Contact">
+            <h2>Contactez-nous</h2>
+            <p class="section-subtitle">Envoyez-nous un message pour rejoindre ou poser une question.</p>
+            <div class="contact-container">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="nom">Nom *</label>
+                        <input type="text" id="nom" name="nom" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="sujet">Sujet</label>
+                        <input type="text" id="sujet" name="sujet">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Envoyer</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Nos coordonnées</h3>
+                    <p><strong>Email:</strong> contact@jesfod.org</p>
+                    <p><strong>Tél:</strong> 674861509</p>
+                    <p><strong>Adresse:</strong> bepanda l an 2000</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jesfod Association. Tous droits réservés. | <a href="mailto:contact@jesfod.org">Contact</a> | <a href="#accueil">Haut de page</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
